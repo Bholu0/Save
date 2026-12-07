@@ -4,20 +4,28 @@ import java.util.Random;
 public class Main {
     public static void main(String[] args) {
 
-        // Constructor = A special method to initialize an object
-        //               You can pass an argument to
-        //               set up initial values
+        // Overloaded Constructor = Allow a class to have multiple constructor
+        //                          with different parameter list.
+        //                          Enable us to initialized an object in various ways.
 
-        Car car1 = new Car("Bugatti", "M17", 2025);
-        Car car2 = new Car("Lambourgini", "F62", 2026);
+        Person person1 = new Person("Robert");
+        Person person2 = new Person("Jack", "Jack123@gmail.com");
+        Person person3 = new Person("Isika", "isika123@gamil.com", 22);
 
-        System.out.println(car1.name);
-        System.out.println(car1.model);
-        System.out.println(car1.year);
+        System.out.println(person1.name);
+        System.out.println(person1.email);
+        System.out.println(person1.age);
 
-        System.out.println(car2.name);
-        System.out.println(car2.model);
-        System.out.println(car2.year);
+        System.out.println(person2.name);
+        System.out.println(person2.email);
+        System.out.println(person2.age);
+
+        System.out.println(person3.name);
+        System.out.println(person3.email);
+        System.out.println(person3.age);
+
+
+
 
 
 
@@ -26,7 +34,6 @@ public class Main {
     }
 }
 //
-
 
 
 
