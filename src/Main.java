@@ -4,37 +4,39 @@ import java.util.Random;
 public class Main {
     public static void main(String[] args) {
 
-        // Overloaded Constructor = Allow a class to have multiple constructor
-        //                          with different parameter list.
-        //                          Enable us to initialized an object in various ways.
 
-        Person person1 = new Person("Robert");
-        Person person2 = new Person("Jack", "Jack123@gmail.com");
-        Person person3 = new Person("Isika", "isika123@gamil.com", 22);
+        /*
+         Car car1 = new Car("M17", "bugatti");
+        Car car2 = new Car("F68", "Fararri");
+        Car car3 = new Car("M199", "Lamborgini");
 
-        System.out.println(person1.name);
-        System.out.println(person1.email);
-        System.out.println(person1.age);
+        Car[] cars = {car1, car2, car3};
 
-        System.out.println(person2.name);
-        System.out.println(person2.email);
-        System.out.println(person2.age);
+        for(Car car : cars){
+            System.out.println(car);
+            car.drive();
+        }
+         */
+        Car car1 = new Car("M17", "bugatti");
+        Car car2 = new Car("F68", "Fararri");
+        Car car3 = new Car("M199", "Lamborgini");
 
-        System.out.println(person3.name);
-        System.out.println(person3.email);
-        System.out.println(person3.age);
+        Car[] cars = {new Car("M17", "bugatti"),
+                new Car("F68", "Fararri"),
+                new Car("M199", "Lamborgini")};
 
+        for(Car car : cars){
+            car.model = "M17";
+        }
 
+        for (Car car : cars) {
+            System.out.println(car);
+            car.drive();
 
-
-
-
-
-
+        }
     }
 }
-//
-//
+
 
 
 
