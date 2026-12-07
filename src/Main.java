@@ -4,29 +4,28 @@ import java.util.Random;
 public class Main {
     public static void main(String[] args) {
 
-        // Object = an entity that can hold data (attributes)
-        //          and can performe actions (methods)
-        //          it is a refrenced data type
+        // Constructor = A special method to initialize an object
+        //               You can pass an argument to
+        //               set up initial values
 
-        Main main = new Main();
-        Car car = new Car();
+        Car car1 = new Car("Bugatti", "M17", 2025);
+        Car car2 = new Car("Lambourgini", "F62", 2026);
 
-        String name = "bholu alam";
-        int age = 20;
-        boolean isSttudent = true;
+        System.out.println(car1.name);
+        System.out.println(car1.model);
+        System.out.println(car1.year);
 
-        System.out.println(car.country);
-        System.out.println(car.model);
-        System.out.println(car.name);
+        System.out.println(car2.name);
+        System.out.println(car2.model);
+        System.out.println(car2.year);
 
-        car.start();
-        car.stop();
+
 
 
 
     }
 }
-//
+
 
 
 

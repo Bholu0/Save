@@ -3,7 +3,7 @@ public class Car {
 
     String name = "Buggati";
     String model = "M17";
-    int Year = 2025;
+    int year = 2025;
     String country = "Germany";
     boolean isRunning = true;
 
@@ -14,5 +14,12 @@ public class Car {
     void stop(){
         System.out.println(isRunning = false);
         System.out.println("your car is not running");
+    }
+
+    Car(String name, String model, int a){
+        this.name = name;
+        this.model = model;
+        this.year = a;
+
     }
 }
