@@ -4,39 +4,36 @@ import java.util.Random;
 public class Main {
     public static void main(String[] args) {
 
+        // Static keyword = Make a variable or methods belong to Class
+        //                  rather than any specific object
+        //                  Commanly used for utility methods or shared resources
+
+       Friend friend1 = new Friend("Harry");
+       Friend friend2 = new Friend("Lucia");
+       Friend friend3 = new Friend("Walt");
+
+
+       /*
+       System.out.println(friend1.numOfFriend);
+       System.out.println(friend2.numOfFriend);
+       System.out.println(friend3.numOfFriend);
+        */
+        System.out.println(Friend.numOfFriend);
+
+        Friend.allFriend();
 
         /*
-         Car car1 = new Car("M17", "bugatti");
-        Car car2 = new Car("F68", "Fararri");
-        Car car3 = new Car("M199", "Lamborgini");
+        Math.round(2.99);
 
-        Car[] cars = {car1, car2, car3};
-
-        for(Car car : cars){
-            System.out.println(car);
-            car.drive();
-        }
+        Math math1 = new Math();
+        math1.round(2.99);
          */
-        Car car1 = new Car("M17", "bugatti");
-        Car car2 = new Car("F68", "Fararri");
-        Car car3 = new Car("M199", "Lamborgini");
 
-        Car[] cars = {new Car("M17", "bugatti"),
-                new Car("F68", "Fararri"),
-                new Car("M199", "Lamborgini")};
 
-        for(Car car : cars){
-            car.model = "M17";
-        }
 
-        for (Car car : cars) {
-            System.out.println(car);
-            car.drive();
 
-        }
     }
 }
-//
 
 
 
