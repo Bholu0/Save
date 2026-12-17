@@ -1,25 +1,15 @@
 public class Person {
 
-    String name = "jack";
-    int age = 25;
-    String email = "jack123@gmail.com";
-    boolean hasCar = true;
+        String first;
+        String last;
 
-    Person(String name){
+        Person(String ok, String okk){
+            this.first = ok;
+            this.last = okk;
+        }
 
-        this.name = name;
-        this.email = "Unprovided";
-        this.age = 0;
+        void showName(){
+            System.out.println(this.first + " " + this.last);
+        }
     }
-    Person(String name, String email){
-        this.name = name;
-        this.email = email;
-        this.age = 0;
-    }
-    Person(String name, String email, int age){
-        this.name = name;
-        this.email = email;
-        this.age = age;
-    }
-}
 //
