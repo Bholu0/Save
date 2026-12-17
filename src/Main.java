@@ -6,7 +6,6 @@ public class Main {
         //                  Used in method overloading and constructor
         //                  calls the parent constructor to initialize the attributes
 
-
         Student student = new Student("Bholu", "alam", 4);
         Person person = new Person("Harry", "Potter");
 
@@ -14,10 +13,11 @@ public class Main {
         student.is();
 
 
-            }
+
+    }
         }
 
-
+//
 
 
 
