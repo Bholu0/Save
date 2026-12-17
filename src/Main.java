@@ -1,23 +1,27 @@
 
 public class Main {
     public static void main(String[] args) {
+        
+                // Method overriding = When a subclass provides its own
+                //                                      implementation of a method that is already defined.
+                //                                      Allows for code reusability and gives specific implementations.
 
-        // super keyboard = Used to refer a parent class (subclass <- superclass)
-        //                  Used in method overloading and constructor
-        //                  calls the parent constructor to initialize the attributes
+                Dog dog = new Dog();
+                Cat cat = new Cat();
+                Fish fish = new Fish();
 
-        Student student = new Student("Bholu", "alam", 4);
-        Person person = new Person("Harry", "Potter");
+                dog.move();
+                cat.move();
+                fish.move();
 
-        person.showName();
-        student.is();
-
-
-
-    }
+            }
         }
 
-//
+
+
+
+
+
 
 
 
