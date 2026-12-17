@@ -1,39 +1,24 @@
-import java.util.Scanner;
-import java.util.Random;
 
 public class Main {
     public static void main(String[] args) {
 
-        // Inheritance = One class inherits attributes and methods
-        //               from another class
-        //               child <- parent
+        // super keyboard = Used to refer a parent class (subclass <- superclass)
+        //                  Used in method overloading and constructor
+        //                  calls the parent constructor to initialize the attributes
 
-        Cat cat = new Cat();
-        Dog dog = new Dog();
 
-        System.out.println(cat.isAlive);
-        System.out.println(dog.isAlive);
+        Student student = new Student("Bholu", "alam", 4);
+        Person person = new Person("Harry", "Potter");
 
-        cat.eat();
-        dog.eat();
+        person.showName();
+        student.is();
 
-        System.out.println(cat.live);
-        System.out.println(dog.live);
 
-        cat.speak();
-        dog.speak();
+            }
+        }
 
 
 
-
-
-
-
-
-
-    }
-}
-//
 
 
 

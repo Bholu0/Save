@@ -4,9 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3f9abf35-7ccc-4af9-afa3-d6490d87a622" name="Changes" comment="Static keyword">
+    <list default="true" id="3f9abf35-7ccc-4af9-afa3-d6490d87a622" name="Changes" comment="Inheritance">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Animal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Car.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Cat.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Dog.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Friend.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Organism.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Person.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Person.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Student.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,6 +24,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="module-info" />
         <option value="Class" />
       </list>
     </option>
@@ -37,61 +46,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000004365" />
-      <entry key="MS500" value="1.0058746571818558" />
-      <entry key="S2" value="1.5413962604936873" />
-      <entry key="S5" value="2.798909455559709" />
-      <entry key="S10" value="4.148358607468929" />
-      <entry key="S30" value="6.877016878183457" />
-      <entry key="S60" value="9.40810858727476" />
-      <entry key="M2" value="13.476003247463103" />
-      <entry key="M5" value="27.287462798004196" />
-      <entry key="M10" value="51.23246726995091" />
-      <entry key="M15" value="73.76803983264101" />
-      <entry key="M30" value="132.62845509781" />
-      <entry key="H1" value="234.94075498848363" />
-      <entry key="H2" value="421.78452206279957" />
-      <entry key="H4" value="762.1719446743969" />
-      <entry key="D1" value="2893.6045934416475" />
-      <entry key="W1" value="4653.323669499863" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000235109420064" />
+      <entry key="S2" value="1.0929680891885123" />
+      <entry key="S5" value="1.677591769488605" />
+      <entry key="S10" value="2.412394308386081" />
+      <entry key="S30" value="4.604056840779011" />
+      <entry key="S60" value="9.330105110489379" />
+      <entry key="M2" value="17.924030489117698" />
+      <entry key="M5" value="33.40845713649299" />
+      <entry key="M10" value="53.03000799580871" />
+      <entry key="M15" value="73.42494233181041" />
+      <entry key="M30" value="134.06260293409753" />
+      <entry key="H1" value="243.06803606797374" />
+      <entry key="H2" value="437.30432896126376" />
+      <entry key="H4" value="784.8109696259905" />
+      <entry key="D1" value="2941.7242693820403" />
+      <entry key="W1" value="4735.229552844574" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="5.612182397634315E-20" />
-      <entry key="MS500" value="1.412031336814323E-4" />
-      <entry key="S2" value="0.11775149728220737" />
-      <entry key="S5" value="0.5622855516238225" />
-      <entry key="S10" value="1.0295622051054225" />
-      <entry key="S30" value="1.6593499612087315" />
-      <entry key="S60" value="2.214972934326332" />
-      <entry key="M2" value="3.0552289922030127" />
-      <entry key="M5" value="4.499979797984014" />
-      <entry key="M10" value="5.888953717883693" />
-      <entry key="M15" value="6.952743455135215" />
-      <entry key="M30" value="9.4759360421994" />
-      <entry key="H1" value="13.93886394978006" />
-      <entry key="H2" value="23.351273835152764" />
-      <entry key="H4" value="44.62016816742967" />
-      <entry key="D1" value="224.1928899145725" />
-      <entry key="W1" value="383.07376543477204" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.595720040443446E-164" />
+      <entry key="S2" value="1.1239297703183339E-41" />
+      <entry key="S5" value="4.17153286935917E-17" />
+      <entry key="S10" value="6.458740488175048E-9" />
+      <entry key="S30" value="0.0018623013875421156" />
+      <entry key="S60" value="0.04320869333396837" />
+      <entry key="M2" value="0.21516673921149795" />
+      <entry key="M5" value="0.7322342681188813" />
+      <entry key="M10" value="1.776904969575245" />
+      <entry key="M15" value="2.966380355612256" />
+      <entry key="M30" value="6.217695958333591" />
+      <entry key="H1" value="11.505804885434047" />
+      <entry key="H2" value="21.383143092917674" />
+      <entry key="H4" value="42.70883082448672" />
+      <entry key="D1" value="222.83001914604014" />
+      <entry key="W1" value="384.2485062955532" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.751592811413752E-11" />
-      <entry key="MS500" value="0.011233997271236652" />
-      <entry key="S2" value="0.8430774037268263" />
-      <entry key="S5" value="2.7581272546169875" />
-      <entry key="S10" value="4.747555044068661" />
-      <entry key="S30" value="8.320619115056271" />
-      <entry key="S60" value="11.491467851665194" />
-      <entry key="M2" value="16.44268507208392" />
-      <entry key="M5" value="31.702881954542274" />
-      <entry key="M10" value="57.03466262047836" />
-      <entry key="M15" value="80.63522442674767" />
-      <entry key="M30" value="142.0265406424553" />
-      <entry key="H1" value="248.81201776356576" />
-      <entry key="H2" value="445.0755770662772" />
-      <entry key="H4" value="806.7367452835314" />
-      <entry key="D1" value="3117.7578823250874" />
-      <entry key="W1" value="5036.387886106028" />
+      <entry key="MS100" value="4.474010273864285E-6" />
+      <entry key="MS500" value="0.0851412054203696" />
+      <entry key="S2" value="0.572152682368204" />
+      <entry key="S5" value="1.2559766722702557" />
+      <entry key="S10" value="2.080982022477212" />
+      <entry key="S30" value="4.415770782242432" />
+      <entry key="S60" value="9.210436421929883" />
+      <entry key="M2" value="17.994133512692994" />
+      <entry key="M5" value="34.035905455928706" />
+      <entry key="M10" value="54.725087396275455" />
+      <entry key="M15" value="76.31539436429104" />
+      <entry key="M30" value="140.20890377522323" />
+      <entry key="H1" value="254.50798113674767" />
+      <entry key="H2" value="458.6272465020579" />
+      <entry key="H4" value="827.4640764394578" />
+      <entry key="D1" value="3164.5143992938833" />
+      <entry key="W1" value="5119.468404458851" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -116,8 +125,10 @@
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/samal/IdeaProjects/MyFIrstProject/src/Main.java&quot;,
@@ -164,7 +175,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Methods" />
     <MESSAGE value="Overloaded Methods" />
     <MESSAGE value="Overload methods example" />
     <MESSAGE value="Scope Variables" />
@@ -187,9 +197,10 @@
     <MESSAGE value="Contructor" />
     <MESSAGE value="Overloaded Constructor" />
     <MESSAGE value="Array in Object" />
-    <MESSAGE value="..." />
     <MESSAGE value="Static keyword" />
-    <option name="LAST_COMMIT_MESSAGE" value="Static keyword" />
+    <MESSAGE value="..." />
+    <MESSAGE value="Inheritance" />
+    <option name="LAST_COMMIT_MESSAGE" value="Inheritance" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
