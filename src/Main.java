@@ -2,22 +2,23 @@
 public class Main {
     public static void main(String[] args) {
 
-        // super = Refers to the parent class
-        //               Used in constructors and method overriding
-        //               Calls the parent constructor to initialize attributes
+        // Method overriding = When a subclass provides its own
+        //                                      implementation of a method that is already defined.
+        //                                      Allows for code reusability and gives specific implementations.
 
-        Person person = new Person("Tom", "Riddle");
-        Student student = new Student("Harry", "Potter", 3);
-        Employee employee = new Employee("Rubeus", "Hagrid", 50000);
+        Dog dog = new Dog();
+        Cat cat = new Cat();
+        Fish fish = new Fish();
 
-       employee.showSalary();
-       person.showName();
-       student.is();
+        dog.move();
+        cat.move();
+        fish.move();
+
+
 
     }
 }
 
-//
 
 
 
