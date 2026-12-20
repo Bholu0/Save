@@ -7,8 +7,12 @@ public class Main {
         //               Calls the parent constructor to initialize attributes
 
         Person person = new Person("Tom", "Riddle");
-        Student student = new Student("Harry", "Potter", 3.25);
+        Student student = new Student("Harry", "Potter", 3);
         Employee employee = new Employee("Rubeus", "Hagrid", 50000);
+
+       employee.showSalary();
+       person.showName();
+       student.is();
 
     }
 }
