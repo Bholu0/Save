@@ -2,22 +2,19 @@
 public class Main {
     public static void main(String[] args) {
 
-        // abstract = Used to define abstract classes and methods.
-        //            Abstraction is the process of hiding implementation details
-        //             and showing only the essential features.
-        //             Abstract classes CAN'T be instantiated directly.
-        //             Can contain 'abstract' methods (which must be implemented)
-        //             Can contain 'concrete' methods (which are inherited)
+        // Interface = A blueprint of a class that specifies a set of abstract method
+        //             that implementing class must define.
+        //             Support multi inheritance like behavior;
 
-        Circle circle = new Circle();
-        Traingle traingle = new Traingle();
+        Rabbit rabbit = new Rabbit();
+        Hawk hawk = new Hawk();
+        Fish fish = new Fish();
 
-        circle.is();
-        traingle.is();
+        rabbit.flee();
+        fish.flee();
+        hawk.flee();
+        hawk.hunt();
 
-        System.out.println(circle.iss());
-        System.out.println(traingle.iss());
 
     }
 }
-//
