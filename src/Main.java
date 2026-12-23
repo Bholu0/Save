@@ -1,79 +1,24 @@
-
 public class Main {
     public static void main(String[] args) {
 
-                // .toString() = Method inherited from the Object class.
-                //                       Used to return a string representation of an object.
-                //                       By default, it returns a hash code as a unique identifier.
-                //                       It can be overridden to provide meaningful details.
+        // Abstraction = Abstraction used to define abstract class and methods.
+        //               Abstraction is the process of hide the implementation details
+        //               and show only essential features;
+        //               Abstract class cant be instantiated directly
+        //               Can contain "Abstract" method (Which must be implemented)
+        //               Can contain "concrete" method (Which is inherited)
 
-                Car car1 = new Car("Ford", "Mustang", 2025, "Red");
-                Car car2 = new Car("Chevrolet", "Corvette", 2026, "Blue");
+        Circle circle = new Circle();
+        Traingle traingle = new Traingle();
 
-                System.out.println(car1);
-                System.out.println(car2);
+        circle.is();
+        traingle.is();
+
+        System.out.println(circle.iss());
+        System.out.println(traingle.iss());
+
+
+
 
     }
 }
-//
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
