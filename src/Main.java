@@ -1,12 +1,13 @@
+
 public class Main {
     public static void main(String[] args) {
 
-        // Abstraction = Abstraction used to define abstract class and methods.
-        //               Abstraction is the process of hide the implementation details
-        //               and show only essential features;
-        //               Abstract class cant be instantiated directly
-        //               Can contain "Abstract" method (Which must be implemented)
-        //               Can contain "concrete" method (Which is inherited)
+        // abstract = Used to define abstract classes and methods.
+        //            Abstraction is the process of hiding implementation details
+        //             and showing only the essential features.
+        //             Abstract classes CAN'T be instantiated directly.
+        //             Can contain 'abstract' methods (which must be implemented)
+        //             Can contain 'concrete' methods (which are inherited)
 
         Circle circle = new Circle();
         Traingle traingle = new Traingle();
@@ -16,9 +17,6 @@ public class Main {
 
         System.out.println(circle.iss());
         System.out.println(traingle.iss());
-
-
-
 
     }
 }
