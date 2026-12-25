@@ -1,28 +1,25 @@
-import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
 
-        // Runtime polymorphism = When the method that gets executed is decided
-        //                        at runtime based on the actual type of the object.
+        // They help protect object data and add rules to accessing or modifying them
+        // GETTERS = Methods that make field READABLE
+        // SETTERS = Methods that make field WRITEABLE
 
-        Scanner scanner = new Scanner(System.in);
+        Car car = new Car("Asor", 2026, "v8");
 
-        Animal animal;
+        System.out.println(car.getName());
+        System.out.println(car.getModel());
+        System.out.println(car.getYear());
 
-        System.out.print("Would you like a dog or a cat? (1 = dog, 2 = cat): ");
-        int choice = scanner.nextInt();
+        car.setModel("V6");
+        car.setYear(2025);
 
-        if(choice == 1){
-            animal = new Dog();
-            animal.speak();
-        }
-        else if(choice == 2){
-            animal = new Cat();
-            animal.speak();
-        }
+        System.out.println(car.getModel());
+        System.out.println(car.getYear());
+
 
 
     }
 }
-//
+
