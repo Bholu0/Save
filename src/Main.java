@@ -2,25 +2,25 @@
 public class Main {
     public static void main(String[] args) {
 
-        // They help protect object data and add rules to accessing or modifying them
-        // GETTERS = Methods that make field READABLE
-        // SETTERS = Methods that make field WRITEABLE
+        // Aggregation = Represents a "has-a" relationship between objects.
+        //               One object contains another object as part of its structure,
+        //               but the contained object/s can exist independently.
 
-        Car car = new Car("Asor", 2026, "v8");
+        Book book1 = new Book("winds of winter", 998);
+        Book book2 = new Book("fire and blood" ,211);
+        Book book3 = new Book("what is to be done", 213);
 
-        System.out.println(car.getName());
-        System.out.println(car.getModel());
-        System.out.println(car.getYear());
+        Book[] books = {book1, book2, book3};
 
-        car.setModel("V6");
-        car.setYear(2025);
+        Library library = new Library("NYC Public Library", 1897, books);
 
-        System.out.println(car.getModel());
-        System.out.println(car.getYear());
+        library.displayInfo();
+    }
+
+
+
 
 
 
     }
-}
 
-//
